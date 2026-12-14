@@ -1,0 +1,22 @@
+{
+  "name": "graphic-design-styles-skills",
+  "version": "1.0.0",
+  "description": "20 Agent Skills gaya desain grafis (Minimalism hingga Handwritten) standar SKILL.md untuk Gemini, Antigravity, Claude Code, Cursor, dan Codex.",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "graphic-design",
+    "poster",
+    "design-styles"
+  ],
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NURSALAM843/graphic-design-styles-skills.git"
+  }
+}
